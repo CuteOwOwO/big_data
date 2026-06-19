@@ -1,0 +1,46 @@
+{
+  "selected_project": "ShopRadar",
+  "reason": "Official business/tax registry data is easier to validate and supports an offline fallback.",
+  "sources": [
+    {
+      "id": "tw-business-tax-registry",
+      "name": "全國營業(稅籍)登記資料集",
+      "source_page_url": "https://data.gov.tw/dataset/9400",
+      "direct_download_url": "https://eip.fia.gov.tw/data/BGMOPEN1.zip",
+      "format": "ZIP containing CSV",
+      "update_frequency": "daily",
+      "expected_fields": [
+        "營業地址",
+        "統一編號",
+        "營業人名稱",
+        "資本額",
+        "設立日期",
+        "名稱",
+        "名稱1",
+        "名稱2",
+        "名稱3"
+      ],
+      "notes": "Primary official source for an online build. Large and refreshed daily, so local MVP should support chunked processing."
+    },
+    {
+      "id": "offline-sample",
+      "name": "Offline sample fallback",
+      "source_page_url": "C:\\Users\\Angus\\Desktop\\big_data\\final\\data\\sample\\business_tax_sample.csv",
+      "direct_download_url": "",
+      "format": "CSV",
+      "update_frequency": "manual",
+      "expected_fields": [
+        "營業地址",
+        "統一編號",
+        "營業人名稱",
+        "資本額",
+        "設立日期",
+        "名稱",
+        "名稱1",
+        "名稱2",
+        "名稱3"
+      ],
+      "notes": "Used automatically when the official download fails or network access is unavailable."
+    }
+  ]
+}

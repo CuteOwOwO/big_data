@@ -1,0 +1,10 @@
+tools/python311/
+data/raw/
+*.zip
+BGMOPEN1.csv
+data/processed/shopradar.db
+data/processed/shops_cleaned.csv
+data/processed/district_industry_summary.csv
+__pycache__/
+.pytest_cache/
+*.py[cod]

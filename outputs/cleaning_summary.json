@@ -1,0 +1,16 @@
+{
+  "mode": "real-data",
+  "input_path": "data\\raw\\BGMOPEN1_extracted\\BGMOPEN1.csv",
+  "output_path": "data\\processed\\shops_cleaned.csv",
+  "aggregate_output_path": "data\\processed\\district_industry_summary.csv",
+  "full_rows_processed": 1708517,
+  "detail_rows_written": 100000,
+  "aggregate_rows_written": 169390,
+  "chunk_size": 50000,
+  "detail_row_limit": 100000,
+  "detail_regions": 5,
+  "detail_industries": 1331,
+  "aggregate_regions": 22,
+  "aggregate_districts": 472,
+  "aggregate_industries": 1577
+}
